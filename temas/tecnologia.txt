@@ -1,0 +1,98 @@
+computador
+notebook
+teclado
+mouse
+monitor
+impressora
+scanner
+processador
+placa mae
+memoria ram
+disco rigido
+ssd
+placa de video
+fonte de alimentacao
+gabinete
+roteador
+modem
+servidor
+nuvem
+internet
+wi-fi
+bluetooth
+cabo de rede
+fibra optica
+algoritmo
+programacao
+codigo fonte
+compilador
+interpretador
+variavel
+funcao
+classe
+objeto
+banco de dados
+inteligencia artificial
+aprendizado de maquina
+rede neural
+ciencia de dados
+big data
+seguranca da informacao
+criptografia
+firewall
+antivirus
+malware
+ransomware
+phishing
+hacker
+sistema operacional
+windows
+linux
+macos
+android
+ios
+navegador
+aplicativo
+software
+hardware
+firmware
+interface
+desenvolvimento web
+front end
+back end
+full stack
+api
+repositorio
+controle de versao
+github
+python
+javascript
+java
+html
+css
+sql
+realidade virtual
+realidade aumentada
+internet das coisas
+blockchain
+criptomoeda
+bitcoin
+robotica
+automacao
+impressao 3d
+drone
+smartphone
+tablet
+smartwatch
+fone de ouvido
+microfone
+webcam
+pendrive
+cartao de memoria
+bateria
+carregador
+satelite
+telefonia movel
+ciberseguranca
+engenheiro de software
+analista de sistemas

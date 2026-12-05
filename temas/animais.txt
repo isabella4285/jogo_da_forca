@@ -1,0 +1,116 @@
+cachorro
+gato
+elefante
+leao
+tigre
+girafa
+zebra
+hipopotamo
+rinoceronte
+macaco
+gorila
+chimpanze
+orangotango
+urso
+urso polar
+panda
+lobo
+raposa
+coelho
+esquilo
+rato
+hamster
+porquinho da india
+castor
+lontra
+foca
+leao marinho
+morsa
+baleia
+golfinho
+tubarao
+polvo
+lula
+agua viva
+estrela do mar
+caranguejo
+lagosta
+camarao
+cavalo marinho
+pinguim
+aguia
+falcao
+coruja
+papagaio
+arara
+tucano
+flamingo
+cisne
+pato
+ganso
+galinha
+galo
+peru
+avestruz
+ema
+pombo
+pardal
+beija flor
+pica pau
+morcego
+cobra
+serpente
+jacare
+crocodilo
+tartaruga
+jabuti
+cagado
+lagarto
+camaleao
+iguana
+lagartixa
+sapo
+ra
+perereca
+salamandra
+abelha
+vespa
+formiga
+borboleta
+mariposa
+besouro
+joaninha
+grilo
+gafanhoto
+louva a deus
+libelula
+mosquito
+mosca
+barata
+aranha
+escorpiao
+centopeia
+minhoca
+caracol
+lesma
+cavalo
+burro
+jumento
+vaca
+boi
+ovelha
+cabra
+porco
+camelo
+dromedario
+lhama
+alpaca
+canguru
+coala
+ornitorrinco
+tamandua
+tatu
+preguica
+capivara
+onca pintada
+jaguatirica

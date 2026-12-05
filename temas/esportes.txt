@@ -1,0 +1,68 @@
+alpinismo
+atletismo
+automobilismo
+badminton
+basquete
+beisebol
+biatlo
+bobsled
+bocha
+boxe
+canoagem
+capoeira
+ciclismo
+corrida
+criquete
+curling
+escalada
+esgrima
+esqui
+futebol
+futebol americano
+futsal
+futevolei
+ginastica artistica
+ginastica ritmica
+golfe
+handebol
+hipismo
+hoquei no gelo
+hoquei sobre grama
+jiu jitsu
+judo
+karate
+kart
+kickboxing
+kung fu
+lacrosse
+levantamento de peso
+luta livre
+maratona
+motociclismo
+muay thai
+natacao
+patinacao
+pentatlo
+pingue pongue
+polo aquatico
+remo
+rugby
+salto com vara
+salto em altura
+salto em distancia
+skate
+snowboard
+softbol
+squash
+sumo
+surfe
+taekwondo
+tenis
+tenis de mesa
+tiro ao alvo
+tiro com arco
+triatlo
+vela
+volei
+volei de praia
+xadrez
